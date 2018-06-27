@@ -1,2 +1,2 @@
-Welcome to the mathematics wiki!
+Welcome to the mathematics wiki!  
 目录：  
